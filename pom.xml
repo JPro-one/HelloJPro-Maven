@@ -16,7 +16,7 @@
         <maven.compiler.release>${java.version}</maven.compiler.release>
         <javafx.version>25.0.2</javafx.version>
         <cssfx.version>11.5.1</cssfx.version>
-        <jpro.platform.version>0.8.2</jpro.platform.version>
+        <jpro.platform.version>0.9.0</jpro.platform.version>
     </properties>
 
     <name>Hello JPro!</name>
